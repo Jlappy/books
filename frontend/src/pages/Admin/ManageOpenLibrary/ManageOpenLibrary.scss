@@ -1,0 +1,71 @@
+.open-library-search-container {
+    padding: 24px;
+
+    .top-actions {
+        margin-bottom: 16px;
+    }
+
+    .search-input-group {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+
+        .search-input {
+            flex: 1;
+            padding: 8px;
+            font-size: 16px;
+        }
+
+        .search-button {
+            padding: 8px 16px;
+        }
+    }
+
+    .message {
+        padding: 12px;
+        margin-bottom: 16px;
+        border-radius: 4px;
+        font-weight: bold;
+
+        &.error-message {
+            background-color: #ffe6e6;
+            color: #c00;
+        }
+
+        &.success-message {
+            background-color: #e6ffe6;
+            color: #070;
+        }
+    }
+
+    .search-results {
+        .book-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+
+            .book-item {
+                display: flex;
+                gap: 16px;
+                background: #fff;
+                border: 1px solid #ddd;
+                padding: 16px;
+                border-radius: 8px;
+
+                .book-cover img {
+                    width: 100px;
+                    height: auto;
+                }
+
+                .book-details {
+                    flex: 1;
+                }
+
+                .book-actions {
+                    display: flex;
+                    align-items: center;
+                }
+            }
+        }
+    }
+}

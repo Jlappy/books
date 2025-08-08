@@ -1,0 +1,18 @@
+.account-page {
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .account-card {
+        max-width: 500px;
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .account-actions {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: flex-end;
+    }
+}

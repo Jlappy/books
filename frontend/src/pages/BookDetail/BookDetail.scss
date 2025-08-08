@@ -1,0 +1,50 @@
+.book-detail-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+
+    .book-detail-card {
+        max-width: 900px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 16px;
+
+        .book-detail-header {
+            display: flex;
+            gap: 24px;
+        }
+
+        .book-detail-image {
+            width: 240px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .book-detail-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .book-detail-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .book-detail-description {
+            margin-top: 20px;
+        }
+
+        .book-detail-loading,
+        .book-detail-error {
+            text-align: center;
+            margin-top: 50px;
+        }
+    }
+
+
+}

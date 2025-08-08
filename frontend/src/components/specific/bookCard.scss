@@ -1,0 +1,80 @@
+.book-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%; // Đảm bảo card có chiều cao bằng nhau nếu grid container dùng grid-template-rows: auto 1fr auto
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    .book-link-area {
+        flex: 1;
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .book-cover-container {
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .book-cover {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: cover;
+        }
+
+        .no-cover {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            width: 100%;
+            background-color: #f0f0f0;
+            color: #999;
+            font-size: 0.9rem;
+
+            .material-icons {
+                font-size: 2rem;
+            }
+        }
+    }
+
+    .book-content {
+        margin-top: 0.5rem;
+        flex-grow: 1;
+
+        .book-title-link {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+
+        .book-author,
+        .book-year,
+        .book-price,
+        .book-description {
+            font-size: 0.9rem;
+            margin-bottom: 0.25rem;
+        }
+    }
+
+    .book-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+}

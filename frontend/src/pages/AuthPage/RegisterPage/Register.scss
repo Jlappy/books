@@ -1,0 +1,22 @@
+.auth-page {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f5f5;
+
+    .auth-left {
+        background: #3f51b5;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 4rem;
+    }
+
+    .auth-right {
+        background: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 4rem;
+    }
+}
